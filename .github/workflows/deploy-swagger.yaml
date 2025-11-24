@@ -11,14 +11,14 @@ jobs:
 
     steps:
       - name: Checkout MATEBALL-SWAGGER repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: MATEBALL/MATEBALL-SWAGGER
           token: ${{ secrets.GITHUB_TOKEN }}
           path: swagger-docs
 
       - name: Checkout MATEBALL-SERVER repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: MATEBALL/MATEBALL-SERVER
           token: ${{ secrets.GITHUB_TOKEN }}
